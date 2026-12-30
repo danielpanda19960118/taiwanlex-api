@@ -1,6 +1,6 @@
 name = "taiwanlex-api"
 main = "src/index.js"
-compatibility_date = "2026-12-31"
+compatibility_date = "2026-12-30"
 # PC deploy: npx wrangler login && npx wrangler deploy
 # Embedded data.js bundle is ~868KB gzipped (under Workers free 1MB limit).
 # Secrets (never commit): npx wrangler secret put API_KEY
